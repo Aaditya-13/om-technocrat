@@ -33,11 +33,11 @@ export default function Footer() {
               <h5>Quick Links</h5>
               <ul>
                 <li><a href="#about">About Us</a></li>
-                <li><a href="#plants">Our Plants</a></li>
                 <li><a href="#products">Products</a></li>
                 <li><a href="#equipment">Equipment</a></li>
-                <li><a href="#certifications">Certifications</a></li>
                 <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#plants">Our Plants</a></li>
+                <li><a href="#clients">Our Clients</a></li>
               </ul>
             </div>
             <div className="footer-col">
