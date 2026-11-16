@@ -23,6 +23,7 @@ export const galleryCategories = {
   ],
   "Quality Testing": [
     { src: "gallery/quality-testing/1st.png", label: "Quality Testing View 1" },
+    { src: "gallery/quality-testing/5-cmm-machine.jpg", label: "CMM Inspection Machine" },
     { src: "gallery/quality-testing/2nd.png", label: "Quality Testing View 2" },
     { src: "gallery/quality-testing/3rd.png", label: "Quality Testing View 3" },
     { src: "gallery/quality-testing/4-quality.jpeg", label: "Quality Testing View 4" }
