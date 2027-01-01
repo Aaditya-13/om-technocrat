@@ -203,11 +203,26 @@
   /* Contact */
           .contact-grid {
             grid-template-columns: 1fr;
+            gap: 32px;
+            margin-top: 32px;
           }
-  .form-row {
+          .form-row {
             grid-template-columns: 1fr;
+            gap: 0;
           }
-  .contact-form-wrapper {
-            padding: 28px 24px;
+          .contact-form-wrapper {
+            padding: 28px 20px;
+          }
+          .contact-info-item a {
+            word-break: break-word;
+          }
+          .contact-map iframe {
+            height: 220px;
+          }
+}
+
+@media (max-width: 480px) {
+          .contact-form-wrapper {
+            padding: 24px 16px;
           }
 }

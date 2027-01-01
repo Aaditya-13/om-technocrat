@@ -86,20 +86,48 @@
    ═══════════════════════════════════════════ */
 
 @media (max-width: 768px) {
+  .company-stats-section {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    padding: 16px 0;
+  }
+
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 12px 0;
+    gap: 8px 0;
+  }
+
+  .stat-item {
+    padding: 10px 8px;
+  }
+
+  .stat-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  .stat-value {
+    font-size: 26px;
+    margin-bottom: 4px;
   }
 
   .stat-text {
     font-size: 11px;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
   }
 }
 
 @media (max-width: 480px) {
-  .stats-grid,
-          .cert-grid {
-            grid-template-columns: 1fr;
-          }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+
+  .stat-text {
+    font-size: 10px;
+    letter-spacing: 0.6px;
+  }
 }

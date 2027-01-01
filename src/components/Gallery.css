@@ -145,3 +145,62 @@
   z-index: 5;
   transition: width 0.1s linear;
 }
+
+
+@media (max-width: 991px) {
+  .gallery-bento-container {
+    gap: 14px;
+    margin-top: 32px;
+  }
+
+  .gallery-main-showcase {
+    height: 320px;
+  }
+
+  .gallery-main-overlay {
+    padding: 24px 20px;
+  }
+
+  .gallery-main-overlay h3 {
+    font-size: 22px;
+    margin-bottom: 4px;
+  }
+
+  .gallery-main-overlay p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-bento-container {
+    gap: 12px;
+  }
+
+  .gallery-main-showcase {
+    height: 240px;
+  }
+
+  .gallery-main-overlay {
+    padding: 16px;
+  }
+
+  .gallery-main-overlay h3 {
+    font-size: 18px;
+  }
+
+  .gallery-main-overlay p {
+    font-size: 13px;
+  }
+
+  .gallery-category-box {
+    min-height: 140px;
+  }
+
+  .gallery-category-overlay {
+    padding: 14px;
+  }
+
+  .gallery-category-overlay span {
+    font-size: 15px;
+  }
+}

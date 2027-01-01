@@ -93,3 +93,14 @@
   width: 24px;
   border-radius: 4px;
 }
+
+@media (max-width: 768px) {
+  .clients-carousel-container {
+    margin-top: 32px;
+  }
+
+  .carousel-dots {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}

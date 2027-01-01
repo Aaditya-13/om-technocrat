@@ -40,6 +40,7 @@
         html {
           scroll-behavior: smooth;
           scroll-padding-top: 80px;
+          overflow-x: hidden;
         }
 
         body {
@@ -344,5 +345,44 @@
   }
   #about {
     padding-top: calc(var(--section-padding) * 2);
+  }
+  .section-label {
+    font-size: 22px;
+    gap: 10px;
+  }
+  .section-label::before,
+  .section-label::after {
+    width: 28px;
+    height: 3px;
+  }
+  .section-title {
+    font-size: 21px;
+    margin-bottom: 16px;
+  }
+  .section-subtitle {
+    font-size: 15px;
+  }
+  .scroll-top {
+    bottom: 18px;
+    right: 18px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+  .section-label {
+    font-size: 18px;
+    gap: 8px;
+  }
+  .section-label::before,
+  .section-label::after {
+    width: 18px;
+  }
+  .section-title {
+    font-size: 19px;
   }
 }

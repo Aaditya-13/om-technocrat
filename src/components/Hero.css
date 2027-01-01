@@ -233,24 +233,63 @@
    ═══════════════════════════════════════════ */
 
 @media (max-width: 768px) {
-  /* Hero */
-          .stats-grid,
-          .cert-grid {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-          }
+  .hero {
+    height: auto;
+    min-height: 100svh;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 96px;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding-top: 24px;
+    padding-bottom: 16px;
+  }
+
+  .hero-tagline {
+    margin-bottom: 28px;
+  }
+
+  .hero-slider-nav {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    transform: none;
+    justify-content: center;
+    margin: 16px auto 20px;
+  }
+
+  .stats-grid,
+  .cert-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
 }
 
 @media (max-width: 480px) {
+  .hero {
+    padding-top: 84px;
+  }
+
   .hero-title {
-            font-size: 36px;
-            letter-spacing: -1px;
-          }
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .hero-tagline {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
   .hero-buttons {
-            flex-direction: column;
-          }
+    flex-direction: column;
+    gap: 12px;
+  }
+
   .hero-buttons .btn {
-            width: 100%;
-            justify-content: center;
-          }
+    width: 100%;
+    justify-content: center;
+    padding: 14px 24px;
+  }
 }

@@ -119,10 +119,19 @@
   .plants-carousel-wrapper {
     flex-direction: column;
     gap: 20px;
+    margin-top: 28px;
   }
   
   .plants-carousel-viewport {
     margin: 0;
+  }
+
+  .plant-carousel-card {
+    padding: 0 6px;
+  }
+
+  .plant-content {
+    padding: 20px;
   }
   
   .carousel-btn {

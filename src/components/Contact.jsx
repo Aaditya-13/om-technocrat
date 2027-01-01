@@ -1,25 +1,47 @@
 import React, { useState } from 'react';
+import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import './Contact.css';
+
+const CONTACT_RECIPIENT_EMAIL = 'inquiry@omtechnocrat.in';
+
+/**
+ * Placeholder submission handler targeting CONTACT_RECIPIENT_EMAIL.
+ * Replace the simulated delay with a real POST request (e.g. cPanel mail endpoint)
+ * after hosting activation without modifying the Contact component UI.
+ */
+function submitEnquiry(_payload) {
+  return new Promise((resolve) => {
+    setTimeout(resolve, 1500);
+  });
+}
 
 export default function Contact() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const payload = {
+      recipient: CONTACT_RECIPIENT_EMAIL,
+      name: formData.get('name'),
+      company: formData.get('company'),
+      email: formData.get('email'),
+      product: formData.get('product'),
+      message: formData.get('message'),
+    };
+
     setIsSubmitting(true);
+    await submitEnquiry(payload);
+    setIsSubmitting(false);
+    setIsSuccess(true);
 
-    // Simulate API call
+    // Reset form success state after 5 seconds
     setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSuccess(true);
-
-      // Reset form success state after 5 seconds
-      setTimeout(() => {
-        setIsSuccess(false);
-        e.target.reset();
-      }, 5000);
-    }, 1500);
+      setIsSuccess(false);
+      form.reset();
+    }, 5000);
   };
 
   return (
@@ -33,28 +55,28 @@ export default function Contact() {
           <div className="reveal-left">
             <div className="contact-info">
               <div className="contact-info-item">
-                <div className="contact-info-icon"><i className="ph ph-map-pin"></i></div>
+                <div className="contact-info-icon"><MapPin size={20} /></div>
                 <div>
                   <h4>Corporate Office</h4>
                   <p>D-44/1, MIDC Area, Ambad,<br />Nashik, Maharashtra – 422010, India</p>
                 </div>
               </div>
               <div className="contact-info-item">
-                <div className="contact-info-icon"><i className="ph ph-phone"></i></div>
+                <div className="contact-info-icon"><Phone size={20} /></div>
                 <div>
                   <h4>Contact</h4>
                   <a href="tel:0253-2305001">0253-2305001</a>
                 </div>
               </div>
               <div className="contact-info-item">
-                <div className="contact-info-icon"><i className="ph ph-envelope"></i></div>
+                <div className="contact-info-icon"><Mail size={20} /></div>
                 <div>
                   <h4>Email</h4>
-                  <a href="mailto:inquiry@omtechnocrat.in">inquiry@omtechnocrat.in</a>
+                  <a href={`mailto:${CONTACT_RECIPIENT_EMAIL}`}>{CONTACT_RECIPIENT_EMAIL}</a>
                 </div>
               </div>
               <div className="contact-info-item">
-                <div className="contact-info-icon"><i className="ph ph-clock"></i></div>
+                <div className="contact-info-icon"><Clock size={20} /></div>
                 <div>
                   <h4>Working Hours</h4>
                   <p>Mon – Sat: 9:00 AM – 6:00 PM IST</p>
@@ -91,8 +113,8 @@ export default function Contact() {
                 <label htmlFor="contactEmail">Email Address *</label>
               </div>
               <div className="form-group floating">
-                <select id="contactProduct" name="product" className="form-control" required>
-                  <option value="" disabled selected hidden></option>
+                <select id="contactProduct" name="product" className="form-control" defaultValue="" required>
+                  <option value="" disabled hidden></option>
                   <option value="seat-frames">Seat Frames</option>
                   <option value="suv-frames">SUV 2nd Row Frames</option>
                   <option value="cushion-pan">Seat Cushion Pan</option>

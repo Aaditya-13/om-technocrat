@@ -96,17 +96,36 @@
    RESPONSIVE
    ═══════════════════════════════════════════ */
 
+@media (max-width: 1024px) {
+  .equipment-card {
+    flex: 0 0 calc(50% - 12px);
+    max-width: calc(50% - 12px);
+  }
+}
+
 @media (max-width: 768px) {
   /* Equipment */
+          .equipment-header {
+            margin-bottom: 32px;
+          }
           .equipment-card {
             flex: 0 0 100%;
             max-width: 100%;
+            padding: 24px 20px;
           }
           .capacity-bar {
-            gap: 16px;
+            gap: 12px;
+            margin-top: 32px;
           }
           .capacity-item {
-            flex: 0 0 calc(50% - 8px);
-            max-width: calc(50% - 8px);
+            flex: 0 0 calc(50% - 6px);
+            max-width: calc(50% - 6px);
+            padding: 22px 14px;
+          }
+          .capacity-value {
+            font-size: 30px;
+          }
+          .capacity-label {
+            font-size: 12px;
           }
 }

@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
+import { Search, Mail } from 'lucide-react';
 import clsx from 'clsx';
 import Stats from './Stats';
 import './Hero.css';
@@ -96,11 +97,11 @@ export default function Hero() {
         >
           <div className="hero-buttons">
             <a href="#products" className="btn btn-primary">
-              <i className="ph ph-magnifying-glass" style={{ fontSize: '20px' }}></i>
+              <Search size={20} />
               Explore Products
             </a>
             <a href="#contact" className="btn btn-outline">
-              <i className="ph ph-envelope-simple" style={{ fontSize: '20px' }}></i>
+              <Mail size={20} />
               Contact Us
             </a>
           </div>

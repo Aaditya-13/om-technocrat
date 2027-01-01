@@ -100,14 +100,30 @@
 }
 
 @media (max-width: 768px) {
+  .cert-list {
+    margin-top: 32px;
+    gap: 20px;
+  }
+
   .cert-row {
     flex-direction: column;
     text-align: center;
-    padding: 24px;
+    padding: 24px 20px;
     gap: 20px;
+  }
+
+  .cert-img-wrapper {
+    flex: 0 0 auto;
+    width: 140px;
+    height: 140px;
+    padding: 16px;
   }
 
   .cert-content {
     text-align: center;
+  }
+
+  .cert-content h4 {
+    font-size: 20px;
   }
 }
