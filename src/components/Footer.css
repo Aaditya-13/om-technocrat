@@ -106,13 +106,23 @@
 @media (max-width: 600px) {
   .footer-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
-    padding-bottom: 40px;
+    gap: 24px;
+    padding-bottom: 32px;
+  }
+
+  .footer-col h5 {
+    margin-bottom: 14px;
+  }
+
+  .footer-col ul li {
+    margin-bottom: 8px;
   }
 
   .footer-bottom {
     flex-direction: column;
-    gap: 10px;
+    gap: 8px;
+    padding: 18px 0;
+    font-size: 12px;
     text-align: center;
   }
 }

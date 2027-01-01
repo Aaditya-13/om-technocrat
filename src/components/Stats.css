@@ -90,16 +90,18 @@
     position: relative;
     bottom: auto;
     left: auto;
-    padding: 16px 0;
+    padding: 14px 0;
+    background: #111111;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 8px 0;
+    gap: 4px 0;
   }
 
   .stat-item {
-    padding: 10px 8px;
+    padding: 8px 6px;
   }
 
   .stat-item:nth-child(2n) {
@@ -107,27 +109,31 @@
   }
 
   .stat-value {
-    font-size: 26px;
+    font-size: 24px;
     margin-bottom: 4px;
   }
 
   .stat-text {
-    font-size: 11px;
-    letter-spacing: 0.8px;
+    font-size: 10.5px;
+    letter-spacing: 0.7px;
   }
 }
 
 @media (max-width: 480px) {
+  .company-stats-section {
+    padding: 12px 0;
+  }
+
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
   .stat-value {
-    font-size: 24px;
+    font-size: 22px;
   }
 
   .stat-text {
-    font-size: 10px;
-    letter-spacing: 0.6px;
+    font-size: 9.5px;
+    letter-spacing: 0.5px;
   }
 }

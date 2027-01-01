@@ -96,7 +96,19 @@
 
 @media (max-width: 768px) {
   .clients-carousel-container {
-    margin-top: 32px;
+    margin-top: 28px;
+  }
+
+  .client-card {
+    padding: 20px 16px;
+    min-height: 90px;
+  }
+
+  .client-logo {
+    max-height: 54px;
+    width: auto;
+    object-fit: contain;
+    margin-bottom: 8px;
   }
 
   .carousel-dots {

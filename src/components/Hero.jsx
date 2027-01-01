@@ -35,7 +35,8 @@ export default function Hero() {
 
   return (
     <section className="hero" id="hero">
-      <div className="hero-slideshow">
+      <div className="hero-main">
+        <div className="hero-slideshow">
         {[1, 3, 2, 4].map((num, idx) => (
           <div key={num} className={clsx("hero-slide", currentSlide === idx && "active")}>
             <img
@@ -117,6 +118,7 @@ export default function Hero() {
             aria-label={`Slide ${idx + 1}`}
           ></button>
         ))}
+      </div>
       </div>
 
       <Stats />

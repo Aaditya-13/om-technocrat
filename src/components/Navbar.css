@@ -151,15 +151,15 @@
   /* Navbar */
 
   .navbar {
-    padding: 8px 0;
-  }
-
-  .navbar.scrolled {
     padding: 6px 0;
   }
 
+  .navbar.scrolled {
+    padding: 5px 0;
+  }
+
   .nav-logo-img {
-    height: 50px;
+    height: 44px;
   }
 
 
@@ -252,7 +252,7 @@
 @media (max-width: 480px) {
 
   .nav-logo-img {
-    height: 46px;
+    height: 40px;
   }
 
   .nav-links {

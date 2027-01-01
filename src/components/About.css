@@ -126,11 +126,17 @@
   }
 
   .about-grid {
-    margin-top: 40px;
+    margin-top: 28px;
   }
 
   .about-description h3 {
-    font-size: 24px;
+    font-size: 21px;
+    margin-bottom: 14px;
+  }
+
+  .about-description p {
+    font-size: 14.5px;
+    line-height: 1.7;
   }
 
   .plants-grid {
